@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Work Receipt"
+  short_description: "Post-task evidence receipts for coding agents"
+  default_prompt: "Use $agent-work-receipt to create a post-task evidence receipt for an agent's completed coding work."
